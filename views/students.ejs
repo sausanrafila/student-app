@@ -1,0 +1,26 @@
+<h1>📋 Data Siswa</h1>
+
+<table width="100%">
+  <tr>
+    <th>Nama</th>
+    <th>Nilai</th>
+    <th>Aksi</th>
+  </tr>
+
+  <% students.forEach(s => { %>
+    <tr>
+      <td><%= s.name %></td>
+      <td>
+        <% s.Scores.forEach(sc => { %>
+          <%= sc.value %>
+        <% }) %>
+      </td>
+      <td>
+        <a href="/students/delete/<%= s.id %>">🗑 Hapus</a>
+      </td>
+    </tr>
+  <% }) %>
+</table>
+
+<br>
+<a href="/">← Kembali</a>

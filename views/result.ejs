@@ -1,0 +1,13 @@
+<h1>📊 Hasil Analisis</h1>
+
+<p><strong>Nama Siswa:</strong> <%= name %></p>
+<p><strong>Nilai Rata-rata:</strong> <%= avg %></p>
+
+<% if (status === "LULUS") { %>
+  <div class="badge lulus">🎉 LULUS</div>
+<% } else { %>
+  <div class="badge tidak-lulus">❌ TIDAK LULUS</div>
+<% } %>
+
+<br><br>
+<a href="/">← Kembali ke Home</a>
